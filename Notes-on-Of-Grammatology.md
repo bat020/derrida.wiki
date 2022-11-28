@@ -1,6 +1,6 @@
 ## Preface
 
-Two parts to this book:
+Two parts to this essay:
 
 * **Part I: Writing before the Letter**, sketches a theoretical matrix; indicating significant historical moments and proposing critical concepts.
 
@@ -9,4 +9,14 @@ Two parts to this book:
 The concern here is both a structural figure and a historical totality. The age already in the past is constituted in every respect as a text: it is legible, effective as a model, and thus "disturbs the time of the line or the line of time". Hence the examination of the Rousseauism of a modern anthropologist (Claude Lévi-Strauss).
 
 ## Part I: Writing before the Letter
+
+### Exergue
+
+1. The one who will shine in the science of writing will shine like the sun. O sun god, by your light you scan the totality of lands as if they were cuneiform signs. – Babylonian scribe, 
+
+2. These three ways of writing correspond to three stages by which men gathered into a nation. The depicting of objects is appropriate to a savage people; sign of words/propositions to a barbaric people; the alphabet to civilised people. – Rousseau, EOL.
+
+3. Alphabetic script is in itself and for itself the most intelligent. – Hegel, Encyclopaedia.
+
+
 
