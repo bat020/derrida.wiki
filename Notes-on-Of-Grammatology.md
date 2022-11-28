@@ -1,5 +1,12 @@
 ## Preface
 
-Two parts to this book: part I is _Writing before the Letter_, which sketches a theoretical matrix; part II is _Nature, Culture, Writing_, which examines an example, Rousseau's _Essay on the Origin of Languages_ ("a short and little-known text"). This interpretation of Rousseau implicitly follows demands set out in part I, namely that reading should free itself from the classical categories of history (of ideas, of literature, of philosophy).
+Two parts to this book:
 
-"I have concerned myself with a _structural figure_ as much as a _historical totality_.". Appeal to an age, already past, that conserves legibility, efficacy, that disturbs the time of the line or line of time: a calling upon and questioning of modern Rousseauian anthropologist Claude Levi-Strauss.
+* Part I, _Writing before the Letter_, sketches a theoretical matrix; indicating significant historical moments and proposing critical concepts.
+
+* Part II, _Nature, Culture, Writing_, puts these concepts to the test with an example, Rousseau's _Essay on the Origin of Languages_ (a short and little-known text). This interpretation implicitly follows the propositions ventured in Part I, namely that reading should free itself from the classical categories of history (of ideas, of literature, of philosophy itself).
+
+The concern here is both a structural figure and a historical totality. The age already in the past is constituted in every respect as a text: it is legible, effective as a model, and thus "disturbs the time of the line or line of time". Hence the questioning of declared Rousseauism of modern  anthropologist (Claude Levi-Strauss).
+
+## Part I: Writing before the Letter
+
